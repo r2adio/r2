@@ -4,8 +4,8 @@
   "version": "0.0.0",
   "packageManager": "pnpm@9.15.0",
   "scripts": {
-    "build": "pnpm -r build",
+    "build": "pnpm --filter @r2/cli build",
     "dev": "pnpm --filter @r2/cli dev",
-    "test": "pnpm -r test"
+    "typecheck": "pnpm --filter @r2/cli typecheck"
   }
 }
